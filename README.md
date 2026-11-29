@@ -73,6 +73,8 @@ More on [sukhbinder.wordpress.com](https://sukhbinder.wordpress.com/)
 
 ### Youtube
 <!-- youtube starts -->
+[At Kia Factory NH44 #shorts](https://www.youtube.com/shorts/uKWzxpg1cq0) - 2026-11-29
+
 [Harminder Sahib Golden Temple Morning Darsan #shorts](https://www.youtube.com/shorts/_7R_u7LhHRs) - 2026-11-27
 
 [Our Agra Roadtrip travel vlog family #shorts](https://www.youtube.com/shorts/qStUTMvEAcg) - 2026-11-26
@@ -84,8 +86,6 @@ More on [sukhbinder.wordpress.com](https://sukhbinder.wordpress.com/)
 [Near Kurnool NH44 Roadtrip #shorts](https://www.youtube.com/shorts/5X4kulyhV3A) - 2026-11-23
 
 [Golden Temple Sarovar Harmandir Sahib Gurudwara #shorts](https://www.youtube.com/shorts/Mkq-seINgAc) - 2026-11-22
-
-[Open roads and Sartaaj Songs    #shorts](https://www.youtube.com/shorts/I4e9ajA5sII) - 2026-11-19
 <!-- youtube ends -->
 More on [youtube.com/@humhairahi](https://www.youtube.com/@humhairahi)
 </td></tr></table>
