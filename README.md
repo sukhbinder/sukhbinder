@@ -73,6 +73,8 @@ More on [sukhbinder.wordpress.com](https://sukhbinder.wordpress.com/)
 
 ### Youtube
 <!-- youtube starts -->
+[Lunch Break Food in roadtrip NH44 #shorts](https://www.youtube.com/shorts/KKzV2Nr0JxA) - 2026-12-03
+
 [Gurudwaras of Amritsar | Golden Temple |Tarn  Taran Gurudwara #humhairahi #kiasonet](https://www.youtube.com/watch?v=sTWJOMZ-o_I) - 2026-12-02
 
 [NH44 Roadtrips #shorts](https://www.youtube.com/shorts/kzIMla7Rlow) - 2026-12-01
@@ -84,8 +86,6 @@ More on [sukhbinder.wordpress.com](https://sukhbinder.wordpress.com/)
 [Our Agra Roadtrip travel vlog family #shorts](https://www.youtube.com/shorts/qStUTMvEAcg) - 2026-11-26
 
 [Chandigarh to Amritsar |Harmandir Sahib Gurudwara | Golden temple | Roadtrip #humhairahi](https://www.youtube.com/watch?v=XdBQnXGZw_0) - 2026-11-25
-
-[Gurudwara Guru Ka Taal Agra gurudwara agra #shorts](https://www.youtube.com/shorts/9SkPsUQejV8) - 2026-11-24
 <!-- youtube ends -->
 More on [youtube.com/@humhairahi](https://www.youtube.com/@humhairahi)
 </td></tr></table>
