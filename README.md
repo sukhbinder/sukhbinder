@@ -73,19 +73,7 @@ More on [sukhbinder.wordpress.com](https://sukhbinder.wordpress.com/)
 
 ### Youtube
 <!-- youtube starts -->
-[Langar @ Gurudwara Nanak Jhira Sahib #shorts](https://www.youtube.com/shorts/qyNn6BxTlGQ) - 2026-12-13
 
-[Chandigarh to Agra Roadtrip |Punjab2Bangalore |#humhairahi #kiasonet](https://www.youtube.com/watch?v=IsTgXImeFcQ) - 2026-12-09
-
-[Amrit Kund Nanak Jhira Sahib #shorts](https://www.youtube.com/shorts/twWMA6viRxg) - 2026-12-05
-
-[Lunch Break Food in roadtrip NH44 #shorts](https://www.youtube.com/shorts/KKzV2Nr0JxA) - 2026-12-03
-
-[Gurudwaras of Amritsar | Golden Temple |Tarn  Taran Gurudwara #humhairahi #kiasonet](https://www.youtube.com/watch?v=sTWJOMZ-o_I) - 2026-12-02
-
-[NH44 Roadtrips #shorts](https://www.youtube.com/shorts/kzIMla7Rlow) - 2026-12-01
-
-[At Kia Factory NH44 #shorts](https://www.youtube.com/shorts/uKWzxpg1cq0) - 2026-11-29
 <!-- youtube ends -->
 More on [youtube.com/@humhairahi](https://www.youtube.com/@humhairahi)
 </td></tr></table>
