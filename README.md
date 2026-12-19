@@ -73,6 +73,8 @@ More on [sukhbinder.wordpress.com](https://sukhbinder.wordpress.com/)
 
 ### Youtube
 <!-- youtube starts -->
+[Nehru Ring Road Hyderabad Towards Gurudwara Nanak Jhira Sahib #shorts](https://www.youtube.com/shorts/cJ-G0KN3yMQ) - 2026-12-19
+
 [Gurudwara Shri Nanak Jhira Sahib #shorts](https://www.youtube.com/shorts/ES25fwZaCgM) - 2026-12-17
 
 [Gurudwara Guru Ka Taal | Agra | Taj Mahal |Tourist SCAM #roadtrip](https://www.youtube.com/watch?v=acO2LpmEYd8) - 2026-12-16
@@ -84,8 +86,6 @@ More on [sukhbinder.wordpress.com](https://sukhbinder.wordpress.com/)
 [Amrit Kund Nanak Jhira Sahib #shorts](https://www.youtube.com/shorts/twWMA6viRxg) - 2026-12-05
 
 [Lunch Break Food in roadtrip NH44 #shorts](https://www.youtube.com/shorts/KKzV2Nr0JxA) - 2026-12-03
-
-[Gurudwaras of Amritsar | Golden Temple |Tarn  Taran Gurudwara #humhairahi #kiasonet](https://www.youtube.com/watch?v=sTWJOMZ-o_I) - 2026-12-02
 <!-- youtube ends -->
 More on [youtube.com/@humhairahi](https://www.youtube.com/@humhairahi)
 </td></tr></table>
