@@ -73,6 +73,8 @@ More on [sukhbinder.wordpress.com](https://sukhbinder.wordpress.com/)
 
 ### Youtube
 <!-- youtube starts -->
+[Outside View @ Gurudwara Nanak Jhira Sahib #shorts](https://www.youtube.com/shorts/n7KbJ1cO8yk) - 2026-12-23
+
 [Nehru Ring Road Hyderabad Towards Gurudwara Nanak Jhira Sahib #shorts](https://www.youtube.com/shorts/cJ-G0KN3yMQ) - 2026-12-19
 
 [Gurudwara Shri Nanak Jhira Sahib #shorts](https://www.youtube.com/shorts/ES25fwZaCgM) - 2026-12-17
@@ -84,8 +86,6 @@ More on [sukhbinder.wordpress.com](https://sukhbinder.wordpress.com/)
 [Chandigarh to Agra Roadtrip |Punjab2Bangalore |#humhairahi #kiasonet](https://www.youtube.com/watch?v=IsTgXImeFcQ) - 2026-12-09
 
 [Amrit Kund Nanak Jhira Sahib #shorts](https://www.youtube.com/shorts/twWMA6viRxg) - 2026-12-05
-
-[Lunch Break Food in roadtrip NH44 #shorts](https://www.youtube.com/shorts/KKzV2Nr0JxA) - 2026-12-03
 <!-- youtube ends -->
 More on [youtube.com/@humhairahi](https://www.youtube.com/@humhairahi)
 </td></tr></table>
