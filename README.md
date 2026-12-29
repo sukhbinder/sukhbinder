@@ -48,6 +48,8 @@ More [recent releases](https://github.com/sukhbinder/sukhbinder/blob/master/rele
 
 ### On my blog
 <!-- blog starts -->
+[Dhirubhai Ambani](https://sukhbinder.wordpress.com/2026/12/29/dhirubhai-ambani/) - 
+
 [2026 was the year of local AI](https://sukhbinder.wordpress.com/2026/12/26/2026-was-the-year-of-local-ai/) - Sat, 26 Dec 2026 02:23:17 +0000
 
 [A Case For Local AI](https://sukhbinder.wordpress.com/2026/11/10/a-case-for-local-ai/) - 
@@ -65,14 +67,14 @@ More [recent releases](https://github.com/sukhbinder/sukhbinder/blob/master/rele
 [Using Qwen3.5 locally with llamacpp in cli](https://sukhbinder.wordpress.com/2026/10/20/using-qwen3-5-locally-with-llamacpp-in-cli/) - 
 
 [The Least Surprising Graph in the world](https://sukhbinder.wordpress.com/2026/10/19/the-least-surprising-graph-in-the-world/) - Mon, 19 Oct 2026 06:56:00 +0000
-
-[Your greatest advantage over LLM](https://sukhbinder.wordpress.com/2026/10/16/your-greatest-advantage-over-llm/) - Fri, 16 Oct 2026 06:46:00 +0000
 <!-- blog ends -->
 More on [sukhbinder.wordpress.com](https://sukhbinder.wordpress.com/)
 </td><td valign="top" width="33%">
 
 ### Youtube
 <!-- youtube starts -->
+[Gurudwara Nanak Jhira Sahib Yatri Niwas #shorts](https://www.youtube.com/shorts/aVMVl0EMs28) - 2026-12-29
+
 [Roadtrip from Agra to Jabalpur #punjab2bangalore #roadtrip #humhairahi normalize](https://www.youtube.com/watch?v=isho1R9n74I) - 2026-12-23
 
 [Outside View @ Gurudwara Nanak Jhira Sahib #shorts](https://www.youtube.com/shorts/n7KbJ1cO8yk) - 2026-12-23
@@ -84,8 +86,6 @@ More on [sukhbinder.wordpress.com](https://sukhbinder.wordpress.com/)
 [Gurudwara Guru Ka Taal | Agra | Taj Mahal |Tourist SCAM #roadtrip](https://www.youtube.com/watch?v=acO2LpmEYd8) - 2026-12-16
 
 [Langar @ Gurudwara Nanak Jhira Sahib #shorts](https://www.youtube.com/shorts/qyNn6BxTlGQ) - 2026-12-13
-
-[Chandigarh to Agra Roadtrip |Punjab2Bangalore |#humhairahi #kiasonet](https://www.youtube.com/watch?v=IsTgXImeFcQ) - 2026-12-09
 <!-- youtube ends -->
 More on [youtube.com/@humhairahi](https://www.youtube.com/@humhairahi)
 </td></tr></table>
