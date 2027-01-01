@@ -48,6 +48,8 @@ More [recent releases](https://github.com/sukhbinder/sukhbinder/blob/master/rele
 
 ### On my blog
 <!-- blog starts -->
+[Happy New Year](https://sukhbinder.wordpress.com/2027/01/01/happy-new-year-5/) - Fri, 01 Jan 2027 11:05:29 +0000
+
 [Dhirubhai Ambani](https://sukhbinder.wordpress.com/2026/12/29/dhirubhai-ambani/) - 
 
 [2026 was the year of local AI](https://sukhbinder.wordpress.com/2026/12/26/2026-was-the-year-of-local-ai/) - Sat, 26 Dec 2026 02:23:17 +0000
@@ -65,8 +67,6 @@ More [recent releases](https://github.com/sukhbinder/sukhbinder/blob/master/rele
 [Crontab for window](https://sukhbinder.wordpress.com/2026/10/21/crontab-for-window/) - Wed, 21 Oct 2026 06:36:00 +0000
 
 [Using Qwen3.5 locally with llamacpp in cli](https://sukhbinder.wordpress.com/2026/10/20/using-qwen3-5-locally-with-llamacpp-in-cli/) - 
-
-[The Least Surprising Graph in the world](https://sukhbinder.wordpress.com/2026/10/19/the-least-surprising-graph-in-the-world/) - Mon, 19 Oct 2026 06:56:00 +0000
 <!-- blog ends -->
 More on [sukhbinder.wordpress.com](https://sukhbinder.wordpress.com/)
 </td><td valign="top" width="33%">
