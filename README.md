@@ -73,19 +73,7 @@ More on [sukhbinder.wordpress.com](https://sukhbinder.wordpress.com/)
 
 ### Youtube
 <!-- youtube starts -->
-[Jharni Narashima Cave Temple Entrance #shorts](https://www.youtube.com/shorts/_JkaDA36i6Q) - 2027-01-01
 
-[Dhurandhar Falls Jabalpur MP Gurudwaras of Jabalpur #humhairahi](https://www.youtube.com/watch?v=sI4oL2vE6NE) - 2026-12-30
-
-[Gurudwara Nanak Jhira Sahib Yatri Niwas #shorts](https://www.youtube.com/shorts/aVMVl0EMs28) - 2026-12-29
-
-[Roadtrip from Agra to Jabalpur #punjab2bangalore #roadtrip #humhairahi normalize](https://www.youtube.com/watch?v=isho1R9n74I) - 2026-12-23
-
-[Outside View @ Gurudwara Nanak Jhira Sahib #shorts](https://www.youtube.com/shorts/n7KbJ1cO8yk) - 2026-12-23
-
-[Nehru Ring Road Hyderabad Towards Gurudwara Nanak Jhira Sahib #shorts](https://www.youtube.com/shorts/cJ-G0KN3yMQ) - 2026-12-19
-
-[Gurudwara Shri Nanak Jhira Sahib #shorts](https://www.youtube.com/shorts/ES25fwZaCgM) - 2026-12-17
 <!-- youtube ends -->
 More on [youtube.com/@humhairahi](https://www.youtube.com/@humhairahi)
 </td></tr></table>
